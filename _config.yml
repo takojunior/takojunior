@@ -13,17 +13,17 @@ title                    : "Xin Wang"
 title_separator          : "-"
 name                     : &name "Xin Wang"
 description              : &description "Vice President, AI & Data Science at Fidelity Investments"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://xwang.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+url                      : https://takojunior.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "xwang.github.io"
+repository               : "takojunior.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "xwang-profile.png"
   name             : "Xin Wang"
   pronouns         : # example: "she/her"  
   bio              : "Vice President, AI & Data Science at Fidelity Investments | Philips Research"
@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : ""
+  googlescholar    : "https://scholar.google.com/citations?user=0xbj66YAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : ""
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "" # Replace this with you Bluesky username
+  bluesky          : # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -84,8 +84,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
+#  books:
+#    title: 'Books'
   manuscripts:
     title: 'Journal Articles'    
   conferences:
