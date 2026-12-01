@@ -26,11 +26,11 @@ author:
   avatar           : "xwang-profile.png"
   name             : "Xin Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Vice President, AI & Data Science at Fidelity Investments | Philips Research"
+  bio              : "Vice President, AI & Data Science at Fidelity Investments"
   location         : ""
   employer         : ""
   uri              : # URL
-  email            : ""
+  email            : "takojunior@gmail.com"
 
   # Academic websites
   academia         : # URL
@@ -38,10 +38,10 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=0xbj66YAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : ""
+  orcid            : # ""
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : ""
+  pubmed           : # ""
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "https://www.linkedin.com/in/xinwangkre/"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
