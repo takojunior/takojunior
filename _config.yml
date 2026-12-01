@@ -26,9 +26,9 @@ author:
   avatar           : "xwang-profile.png"
   name             : "Xin Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Vice President, AI & Data Science at Fidelity Investments"
-  location         : ""
-  employer         : ""
+  bio              : "Vice President, AI & Data Science at Fidelity Investments | Previously at Philips Research"
+  location         : # ""
+  employer         : # ""
   uri              : # URL
   email            : "takojunior@gmail.com"
 

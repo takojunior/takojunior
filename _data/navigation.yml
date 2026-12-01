@@ -12,7 +12,7 @@ main:
     url: /publications/
 
   - title: "Patents"
-    url: /patent
+    url: /patent/
 
   - title: "Talks"
     url: /talks/    
