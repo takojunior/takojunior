@@ -25,9 +25,9 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 ## Experience
 
 - **Fidelity Investments** · Present<br>
-  2023-Present Vice President, Data Science<br>
-  2020-2023 Principal Data Scientist<br>
-  2018-2019 Senior Data Scientist
+  2023-Present, Vice President, Data Science<br>
+  2020-2022, Principal Data Scientist<br>
+  2018-2019, Senior Data Scientist
 - **Philips Research North America** · 2016–2018<br>
   Research Scientist
 - **University of Connecticut** · 2011–2016<br>
@@ -37,7 +37,7 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 
 I unlocked badges for skiing milestones in a single day.
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
+<div id="ski-badges" style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
   {% assign ski_everest = '/images/ski_everest.png' | relative_url %}
   {% assign ski_marathon = '/images/ski_marathon.png' | relative_url %}
   <a href="{{ ski_everest }}">
@@ -47,3 +47,28 @@ I unlocked badges for skiing milestones in a single day.
     <img src="{{ ski_marathon }}" alt="View full-size Ski Marathon badge" width="150">
   </a>
 </div>
+
+<dialog id="ski-badge-preview" aria-label="Enlarged skiing badge" style="max-width: 90vw;">
+  <form method="dialog" style="text-align: right; margin-bottom: 0.5rem;">
+    <button type="submit" autofocus>Close</button>
+  </form>
+  <img alt="" style="display: block; max-width: 100%; width: auto; max-height: 75vh; object-fit: contain;">
+</dialog>
+
+<script>
+  (() => {
+    const dialog = document.getElementById('ski-badge-preview');
+    if (typeof dialog.showModal !== 'function') return;
+
+    const preview = dialog.querySelector('img');
+    document.querySelectorAll('#ski-badges a').forEach((badge) => {
+      badge.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        preview.src = badge.href;
+        preview.alt = badge.querySelector('img').alt.replace('View full-size ', '');
+        dialog.showModal();
+      });
+    });
+  })();
+</script>
