@@ -6,7 +6,7 @@ venue: "USPTO"
 date: 2019-05-23
 location: "United States"
 patent_number: "US20190156952A1"
-patenturl: "/files/us20190156952a1.pdf"
+patenturl: "/pdf/us20190156952a1.pdf"
 inventors: ["Eran Simhon", "Xin Wang", "Reza Sharifi Sedeh", "Amir Abdolahi", "Cecilia Meijer"]
 excerpt: "The application describes an adjustable socioeconomic index that combines demographic and health outcome data."
 ---
@@ -19,4 +19,4 @@ Eran Simhon, Xin Wang, Reza Sharifi Sedeh, Amir Abdolahi, Cecilia Meijer
 
 **Patent records**
 
-- Published U.S. patent application [US20190156952A1](https://patents.justia.com/patent/20190156952) · [Download PDF]({{< site-url "/files/us20190156952a1.pdf" >}})
+- Published U.S. patent application [US20190156952A1](https://patents.justia.com/patent/20190156952) · [Download PDF]({{< site-url "/pdf/us20190156952a1.pdf" >}})

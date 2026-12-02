@@ -7,3 +7,6 @@
 /.idea/
 /.vscode/
 .DS_Store
+
+# Downloaded comparison site
+/wouterkool.github.io-master/

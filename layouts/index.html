@@ -1,7 +1,7 @@
 {{ define "main" }}
-  <div class="container profile-home__intro">
+  <section id="about" class="container profile-home__intro" aria-labelledby="about-title">
     <aside class="profile-home__identity" aria-label="Profile">
-      <img class="profile-home__portrait" src="{{ site.Params.avatar | relURL }}" alt="{{ site.Title }}" width="220" height="220">
+      <img class="profile-home__portrait" src="{{ site.Params.avatar | relURL }}" alt="{{ site.Title }}" width="200" height="200">
       <p class="profile-home__name">{{ site.Title }}</p>
       <p>{{ .Params.profile_role }}<br>{{ .Params.profile_affiliation }}</p>
       <ul class="profile-home__links">
@@ -12,10 +12,10 @@
       </ul>
     </aside>
     <article>
-      <h1>{{ .Title }}</h1>
+      <h1 id="about-title">{{ .Title }}</h1>
       {{ .Content }}
     </article>
-  </div>
+  </section>
 
   {{ range .Params.home_sections }}
     {{ $section := . }}

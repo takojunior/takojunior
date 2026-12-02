@@ -4,7 +4,7 @@ title = 'Xin Wang'
 disableKinds = ['taxonomy', 'term']
 
 [params]
-  avatar = 'images/xwang-profile.png'
+  avatar = 'img/xwang-profile.png'
   email = 'takojunior@gmail.com'
   scholar = 'https://scholar.google.com/citations?user=0xbj66YAAAAJ'
   github = 'https://github.com/takojunior'
@@ -25,3 +25,14 @@ disableKinds = ['taxonomy', 'term']
   name = 'Talks'
   pageRef = '/talks'
   weight = 30
+
+# Publish assets at their original URLs as well.
+[[module.mounts]]
+  source = 'static'
+  target = 'static'
+[[module.mounts]]
+  source = 'static/img'
+  target = 'static/images'
+[[module.mounts]]
+  source = 'static/pdf'
+  target = 'static/files'

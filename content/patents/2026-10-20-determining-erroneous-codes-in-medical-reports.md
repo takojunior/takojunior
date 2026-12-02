@@ -6,7 +6,7 @@ venue: "USPTO"
 date: 2026-10-20
 location: "United States"
 patent_number: "US12770742B2"
-patenturl: "/files/us12770742b2.pdf"
+patenturl: "/pdf/us12770742b2.pdf"
 inventors: ["Xin Wang", "Yugang Jia", "Merlijn Sevenster"]
 excerpt: "The patent describes using patterns learned from medical reports to flag potentially erroneous codes in structured reporting."
 ---
@@ -19,6 +19,6 @@ Xin Wang, Yugang Jia, Merlijn Sevenster
 
 **Patent records**
 
-- U.S. patent grant [US12770742B2](https://patents.justia.com/patent/12770742) · [Download PDF]({{< site-url "/files/us12770742b2.pdf" >}})
-- U.S. application [US20210012066A1](https://patents.justia.com/patent/20210012066) · [Download PDF]({{< site-url "/files/us20210012066a1.pdf" >}})
+- U.S. patent grant [US12770742B2](https://patents.justia.com/patent/12770742) · [Download PDF]({{< site-url "/pdf/us12770742b2.pdf" >}})
+- U.S. application [US20210012066A1](https://patents.justia.com/patent/20210012066) · [Download PDF]({{< site-url "/pdf/us20210012066a1.pdf" >}})
 - International application [WO2019175302A1](https://patents.google.com/patent/WO2019175302A1)

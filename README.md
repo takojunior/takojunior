@@ -10,7 +10,7 @@ This repository contains the Hugo source for [takojunior.github.io](https://tako
 | `static/` | CSS, JavaScript, images, and downloadable PDFs |
 | `hugo.toml` | Site URL, profile links, and archive navigation |
 
-Hugo serves `static/images/` and `static/files/` at `/images/` and `/files/`.
+Hugo builds homepage and detail pages as HTML directories under `public/`. Publication and talk pages are grouped under `publication/` and `talk/`, with patents under `patents/`. Images and PDFs live in `static/img/` and `static/pdf/`. Existing page URLs redirect as needed, and Hugo also publishes assets at their original URLs.
 
 Run `hugo server` to preview locally. Run `hugo --minify` to generate `public/`, which Git ignores. GitHub Actions generates a fresh copy of that folder and uploads it to GitHub Pages.
 

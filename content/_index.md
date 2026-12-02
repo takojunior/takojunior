@@ -47,11 +47,11 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 I unlocked badges for skiing milestones in a single day.
 
 <div id="ski-badges" style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
-  <a href="{{< site-url "/images/ski_everest.png" >}}">
-    <img src="{{< site-url "/images/ski_everest.png" >}}" alt="View full-size Ski Everest badge" width="150" height="150" style="width: 150px; height: 150px; object-fit: contain;">
+  <a href="{{< site-url "/img/ski_everest.png" >}}">
+    <img src="{{< site-url "/img/ski_everest.png" >}}" alt="View full-size Ski Everest badge" width="150" height="150" style="width: 150px; height: 150px; object-fit: contain;">
   </a>
-  <a href="{{< site-url "/images/ski_marathon.png" >}}">
-    <img src="{{< site-url "/images/ski_marathon.png" >}}" alt="View full-size Ski Marathon badge" width="150" height="150" style="width: 150px; height: 150px; object-fit: contain;">
+  <a href="{{< site-url "/img/ski_marathon.png" >}}">
+    <img src="{{< site-url "/img/ski_marathon.png" >}}" alt="View full-size Ski Marathon badge" width="150" height="150" style="width: 150px; height: 150px; object-fit: contain;">
   </a>
 </div>
 
