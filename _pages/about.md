@@ -41,10 +41,10 @@ I unlocked badges for skiing milestones in a single day.
   {% assign ski_everest = '/images/ski_everest.png' | relative_url %}
   {% assign ski_marathon = '/images/ski_marathon.png' | relative_url %}
   <a href="{{ ski_everest }}">
-    <img src="{{ ski_everest }}" alt="View full-size Ski Everest badge" width="150">
+    <img src="{{ ski_everest }}" alt="View full-size Ski Everest badge" width="150" height="150" style="width: 150px; height: 150px; object-fit: contain;">
   </a>
   <a href="{{ ski_marathon }}">
-    <img src="{{ ski_marathon }}" alt="View full-size Ski Marathon badge" width="150">
+    <img src="{{ ski_marathon }}" alt="View full-size Ski Marathon badge" width="150" height="150" style="width: 150px; height: 150px; object-fit: contain;">
   </a>
 </div>
 
