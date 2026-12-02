@@ -30,3 +30,12 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
   Research Scientist
 - **University of Connecticut** · 2011–2016  
   PhD in Computer Science & Engineering
+
+## Skiing
+
+I unlocked badges for skiing milestones in a single day.
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
+  <img src="{{ '/images/ski_everest.png' | relative_url }}" alt="Ski Everest badge" width="150">
+  <img src="{{ '/images/ski_marathon.png' | relative_url }}" alt="Ski Marathon badge" width="150">
+</div>
