@@ -1,7 +1,10 @@
 ---
 permalink: /
 title: "About me"
+layout: home-profile
 author_profile: true
+profile_role: "Vice President, Data Science"
+profile_affiliation: "Fidelity Investments"
 redirect_from: 
   - /about/
   - /about.html
@@ -12,6 +15,17 @@ I’m a Vice President in AI and Data Science at Fidelity Investments. Previousl
 I work at the intersection of machine learning, data mining, and optimization. In recommender systems, I use Bayesian deep learning to estimate uncertainty and combine active learning with optimization to decide which items to explore when interaction data are sparse. My healthcare research has focused on learning from conflicting biomedical annotations, analyzing medical images, and detecting coding errors in structured medical reports.
 
 I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source library for finding frequent patterns in event sequences subject to user-defined constraints. I’ve used these patterns to predict intent from clickstream data.
+
+<div class="profile-home__details" markdown="1">
+<section markdown="1">
+
+## Activity and Services
+
+- PC Member of AAAI and IAAI
+- Reviewer of KDD and IJCAI
+
+</section>
+<section markdown="1">
 
 ## Experience
 
@@ -24,12 +38,8 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 - **University of Connecticut** · 2011–2016<br>
   Ph.D. in Computer Science & Engineering
 
-[//]: # ([Publications]&#40;{{ '/publications/' | relative_url }}&#41; · [Patents]&#40;{{ '/patents/' | relative_url }}&#41; · [Talks]&#40;{{ '/talks/' | relative_url }}&#41;)
-
-## Activity and Services
-
-- PC Member of AAAI and IAAI
-- Reviewer of KDD and IJCAI
+</section>
+</div>
 
 ## Skiing
 

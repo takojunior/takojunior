@@ -1,0 +1,43 @@
+---
+layout: default
+---
+
+{% assign author = site.author %}
+<main id="main" class="profile-home">
+  <div class="profile-home__intro">
+    {% if page.author_profile %}
+      <aside class="profile-home__identity" aria-label="Profile">
+        <img class="profile-home__portrait" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name | escape }}" width="220" height="220">
+        <p class="profile-home__name">{{ author.name | escape }}</p>
+        <p>{{ page.profile_role | escape }}<br>{{ page.profile_affiliation | escape }}</p>
+        <ul class="profile-home__links">
+          {% if author.email %}<li><a href="mailto:{{ author.email | escape }}">Email</a></li>{% endif %}
+          {% if author.googlescholar %}<li><a href="{{ author.googlescholar | escape }}">Google Scholar</a></li>{% endif %}
+          {% if author.github %}<li><a href="https://github.com/{{ author.github | escape }}">GitHub</a></li>{% endif %}
+          {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}/">LinkedIn</a></li>{% endif %}
+        </ul>
+      </aside>
+    {% endif %}
+
+    <article class="profile-home__bio">
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </article>
+  </div>
+
+  {% assign recent_publications = site.publications | sort: 'date' | reverse %}
+  {% if recent_publications.size > 0 %}
+    <section class="profile-home__publications" aria-labelledby="recent-publications">
+      <h2 id="recent-publications">Recent Publications</h2>
+      <ul>
+        {% for publication in recent_publications limit: 5 %}
+          <li>
+            <a href="{{ publication.url | relative_url }}">{{ publication.title | escape }}</a>
+            <br>{{ publication.venue | escape }} · {{ publication.date | date: '%Y' }}
+          </li>
+        {% endfor %}
+      </ul>
+      <a href="{{ '/publications/' | relative_url }}">All publications</a>
+    </section>
+  {% endif %}
+</main>
