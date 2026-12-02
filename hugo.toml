@@ -25,13 +25,3 @@ disableKinds = ['taxonomy', 'term']
   name = 'Talks'
   pageRef = '/talks'
   weight = 30
-
-[[module.mounts]]
-  source = 'static'
-  target = 'static'
-[[module.mounts]]
-  source = 'images'
-  target = 'static/images'
-[[module.mounts]]
-  source = 'files'
-  target = 'static/files'

@@ -1,7 +1,17 @@
 # Xin Wang’s website
 
-The site is built with [Hugo](https://gohugo.io/). Run `hugo server` from the repository root for local preview, or `hugo --minify` to build the static site in `public/`. The deployment workflow uses Hugo 0.147.9.
+This repository contains the Hugo source for [takojunior.github.io](https://takojunior.github.io/). The deployment workflow uses Hugo 0.147.9.
 
-Edit the homepage in `content/_index.md` and add research entries in `content/publications/`, `content/patents/`, and `content/talks/`. Set profile links and navigation in `hugo.toml`. The existing `images/` and `files/` directories are served at their original URLs.
+| Path | What to edit |
+| --- | --- |
+| `content/_index.md` | Biography, role, affiliation, and homepage section order |
+| `content/publications/`, `content/patents/`, `content/talks/` | Research entries |
+| `layouts/` | Homepage, archive, and detail page templates |
+| `static/` | CSS, JavaScript, images, and downloadable PDFs |
+| `hugo.toml` | Site URL, profile links, and archive navigation |
 
-On GitHub, set **Settings → Pages → Source** to **GitHub Actions**. The deployment workflow runs on pushes to `profile` and uses the Pages URL supplied by GitHub. It can also be run manually from the **Actions** tab.
+Hugo serves `static/images/` and `static/files/` at `/images/` and `/files/`.
+
+Run `hugo server` to preview locally. Run `hugo --minify` to generate `public/`, which Git ignores. GitHub Actions generates a fresh copy of that folder and uploads it to GitHub Pages.
+
+In **Settings → Pages**, set **Source** to **GitHub Actions**. Pushes to `master` trigger the deployment workflow, which can also be run manually from the **Actions** tab.

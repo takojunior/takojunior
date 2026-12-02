@@ -17,19 +17,24 @@
     </article>
   </div>
 
-  {{ with site.GetPage "/publications" }}
-    <section class="profile-home__publications" aria-labelledby="recent-publications">
-      <div class="container profile-home__section">
-        <h2 id="recent-publications">Recent Publications</h2>
-        <div>
-          <ul class="entry-list">
-            {{ range first 5 .RegularPages.ByDate.Reverse }}
-              {{ partial "entry.html" . }}
-            {{ end }}
-          </ul>
-          <a class="section-link" href="{{ .RelPermalink }}">All publications</a>
-        </div>
-      </div>
-    </section>
+  {{ range .Params.home_sections }}
+    {{ $section := . }}
+    {{ with site.GetPage (printf "/%s" $section) }}
+      {{ if .RegularPages }}
+        <section class="profile-home__research" aria-labelledby="{{ $section }}">
+          <div class="container profile-home__section">
+            <h2 id="{{ $section }}">{{ .Title }}</h2>
+            <div>
+              <ul class="entry-list profile-home__entries">
+                {{ range .RegularPages.ByDate.Reverse }}
+                  {{ partial "home-entry.html" . }}
+                {{ end }}
+              </ul>
+              <a class="section-link" href="{{ .RelPermalink }}">Browse {{ lower .Title }}</a>
+            </div>
+          </div>
+        </section>
+      {{ end }}
+    {{ end }}
   {{ end }}
 {{ end }}

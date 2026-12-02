@@ -2,7 +2,11 @@
 title: "About me"
 profile_role: "Vice President, Data Science"
 profile_affiliation: "Fidelity Investments"
-aliases: 
+home_sections:
+  - publications
+  - talks
+  - patents
+aliases:
   - /about/
   - /about.html
 ---

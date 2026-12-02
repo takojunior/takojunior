@@ -55,7 +55,16 @@ main { padding-block: clamp(2rem, 5vw, 4rem); }
 .profile-home__details { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem 2rem; }
 .profile-home__details ul { padding-inline-start: 1.25rem; }
 .profile-home__details li + li { margin-top: 0.6rem; }
-.profile-home__publications { background: var(--section); }
+.profile-home__research:nth-of-type(odd) { background: var(--section); }
+.profile-home__entries li { margin-bottom: 1.5rem; }
+.profile-home__entries h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.profile-home__entries p { margin-block: 0.25rem 0.5rem; }
+.profile-home__entries .section-link { font-size: 0.875rem; }
 .section-link {
   display: inline-block;
   border: 1px solid currentColor;

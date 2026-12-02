@@ -1,0 +1,10 @@
+<li>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p class="entry-meta">
+    {{ .Date.Format "2006" }}{{ with .Params.venue }} · {{ . }}{{ end }}{{ with .Params.location }} · {{ . }}{{ end }}
+  </p>
+  {{ if eq .Section "talks" }}{{ .Summary }}{{ end }}
+  {{ with .Params.paperurl }}
+    <a class="section-link" href="{{ if hasPrefix . "/" }}{{ . | strings.TrimPrefix "/" | relURL }}{{ else }}{{ . }}{{ end }}">Read paper</a>
+  {{ end }}
+</li>
