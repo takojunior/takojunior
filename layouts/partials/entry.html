@@ -1,0 +1,4 @@
+<li>
+  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  {{ with .Params.venue }}<br><span class="entry-meta">{{ . }} · {{ $.Date.Format "2006" }}</span>{{ end }}
+</li>
