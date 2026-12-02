@@ -1,0 +1,31 @@
+{{ define "main" }}
+  <div class="profile-home__intro">
+    <aside class="profile-home__identity" aria-label="Profile">
+      <img class="profile-home__portrait" src="{{ site.Params.avatar | relURL }}" alt="{{ site.Title }}" width="220" height="220">
+      <p class="profile-home__name">{{ site.Title }}</p>
+      <p>{{ .Params.profile_role }}<br>{{ .Params.profile_affiliation }}</p>
+      <ul class="profile-home__links">
+        <li><a href="mailto:{{ site.Params.email }}">Email</a></li>
+        <li><a href="{{ site.Params.scholar }}">Google Scholar</a></li>
+        <li><a href="{{ site.Params.github }}">GitHub</a></li>
+        <li><a href="{{ site.Params.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </aside>
+    <article>
+      <h1>{{ .Title }}</h1>
+      {{ .Content }}
+    </article>
+  </div>
+
+  {{ with site.GetPage "/publications" }}
+    <section class="profile-home__publications" aria-labelledby="recent-publications">
+      <h2 id="recent-publications">Recent Publications</h2>
+      <ul class="entry-list">
+        {{ range first 5 .RegularPages.ByDate.Reverse }}
+          {{ partial "entry.html" . }}
+        {{ end }}
+      </ul>
+      <a href="{{ .RelPermalink }}">All publications</a>
+    </section>
+  {{ end }}
+{{ end }}

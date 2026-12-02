@@ -1,0 +1,37 @@
+baseURL = 'https://takojunior.github.io/'
+languageCode = 'en-us'
+title = 'Xin Wang'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  avatar = 'images/xwang-profile.png'
+  email = 'takojunior@gmail.com'
+  scholar = 'https://scholar.google.com/citations?user=0xbj66YAAAAJ'
+  github = 'https://github.com/takojunior'
+  linkedin = 'https://www.linkedin.com/in/xinwangkre/'
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[[menus.main]]
+  name = 'Publications'
+  pageRef = '/publications'
+  weight = 10
+[[menus.main]]
+  name = 'Patents'
+  pageRef = '/patents'
+  weight = 20
+[[menus.main]]
+  name = 'Talks'
+  pageRef = '/talks'
+  weight = 30
+
+[[module.mounts]]
+  source = 'static'
+  target = 'static'
+[[module.mounts]]
+  source = 'images'
+  target = 'static/images'
+[[module.mounts]]
+  source = 'files'
+  target = 'static/files'

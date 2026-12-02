@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ if eq .Section "publications" }}
+    {{ if site.Params.scholar }}<p>Find my articles on <a href="{{ site.Params.scholar }}">Google Scholar</a>.</p>{{ end }}
+    {{ range slice (dict "key" "manuscripts" "title" "Journal Articles") (dict "key" "conferences" "title" "Conference Papers") }}
+      {{ $pages := where $.RegularPages.ByDate.Reverse "Params.category" .key }}
+      {{ if $pages }}
+        <h2>{{ .title }}</h2>
+        <ul class="entry-list">{{ range $pages }}{{ partial "entry.html" . }}{{ end }}</ul>
+      {{ end }}
+    {{ end }}
+  {{ else }}
+    <ul class="entry-list">{{ range .RegularPages.ByDate.Reverse }}{{ partial "entry.html" . }}{{ end }}</ul>
+  {{ end }}
+{{ end }}

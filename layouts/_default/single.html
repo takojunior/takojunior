@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <article class="detail-page">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.venue }}
+      <p class="entry-meta">
+        {{ . }} · {{ $.Date.Format "2006" }}
+        {{ with $.Params.location }} · {{ . }}{{ end }}
+      </p>
+    {{ end }}
+    {{ .Content }}
+    {{ with .Params.citation }}<p>{{ . | safeHTML }}</p>{{ end }}
+    {{ with .Params.paperurl }}
+      <p><a href="{{ if hasPrefix . "/" }}{{ . | strings.TrimPrefix "/" | relURL }}{{ else }}{{ . }}{{ end }}">Read paper</a></p>
+    {{ end }}
+  </article>
+{{ end }}
