@@ -18,7 +18,7 @@
       </ul>
     </nav>
   </header>
-  <main class="container">{{ block "main" . }}{{ end }}</main>
+  <main class="{{ if .IsHome }}profile-home{{ else }}container{{ end }}">{{ block "main" . }}{{ end }}</main>
   <footer class="container site-footer">{{ site.Title }}</footer>
 </body>
 </html>

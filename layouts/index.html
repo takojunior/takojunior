@@ -1,5 +1,5 @@
 {{ define "main" }}
-  <div class="profile-home__intro">
+  <div class="container profile-home__intro">
     <aside class="profile-home__identity" aria-label="Profile">
       <img class="profile-home__portrait" src="{{ site.Params.avatar | relURL }}" alt="{{ site.Title }}" width="220" height="220">
       <p class="profile-home__name">{{ site.Title }}</p>
@@ -19,13 +19,17 @@
 
   {{ with site.GetPage "/publications" }}
     <section class="profile-home__publications" aria-labelledby="recent-publications">
-      <h2 id="recent-publications">Recent Publications</h2>
-      <ul class="entry-list">
-        {{ range first 5 .RegularPages.ByDate.Reverse }}
-          {{ partial "entry.html" . }}
-        {{ end }}
-      </ul>
-      <a href="{{ .RelPermalink }}">All publications</a>
+      <div class="container profile-home__section">
+        <h2 id="recent-publications">Recent Publications</h2>
+        <div>
+          <ul class="entry-list">
+            {{ range first 5 .RegularPages.ByDate.Reverse }}
+              {{ partial "entry.html" . }}
+            {{ end }}
+          </ul>
+          <a class="section-link" href="{{ .RelPermalink }}">All publications</a>
+        </div>
+      </div>
     </section>
   {{ end }}
 {{ end }}
