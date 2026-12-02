@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I’m a Vice President in AI and Data Science at Fidelity Investments. Previously, I was a research scientist at Philips Research North America. I earned my PhD in Computer Science and engineering from the University of Connecticut.
+I’m a Vice President in AI and Data Science at Fidelity Investments. Previously, I was a research scientist at Philips Research North America. I earned my PhD in Computer Science and Engineering from the University of Connecticut.
 
 ## Research
 
@@ -24,11 +24,13 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 
 ## Experience
 
-- **Fidelity Investments** · Present  
-  Vice President, Data Science
-- **Philips Research North America** · 2016–2018  
+- **Fidelity Investments** · Present<br>
+  2023-Present Vice President, Data Science<br>
+  2020-2023 Principal Data Scientist<br>
+  2018-2019 Senior Data Scientist
+- **Philips Research North America** · 2016–2018<br>
   Research Scientist
-- **University of Connecticut** · 2011–2016  
+- **University of Connecticut** · 2011–2016<br>
   PhD in Computer Science & Engineering
 
 ## Skiing
