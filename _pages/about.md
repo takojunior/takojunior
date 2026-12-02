@@ -38,6 +38,12 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 I unlocked badges for skiing milestones in a single day.
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
-  <img src="{{ '/images/ski_everest.png' | relative_url }}" alt="Ski Everest badge" width="150">
-  <img src="{{ '/images/ski_marathon.png' | relative_url }}" alt="Ski Marathon badge" width="150">
+  {% assign ski_everest = '/images/ski_everest.png' | relative_url %}
+  {% assign ski_marathon = '/images/ski_marathon.png' | relative_url %}
+  <a href="{{ ski_everest }}">
+    <img src="{{ ski_everest }}" alt="View full-size Ski Everest badge" width="150">
+  </a>
+  <a href="{{ ski_marathon }}">
+    <img src="{{ ski_marathon }}" alt="View full-size Ski Marathon badge" width="150">
+  </a>
 </div>
