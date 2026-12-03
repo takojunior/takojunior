@@ -70,7 +70,7 @@ main { padding-block: clamp(2rem, 5vw, 4rem); }
   line-height: 1.4;
 }
 .profile-home__entries p { margin-block: 0.25rem 0.5rem; }
-.profile-home__entries .section-link { font-size: 0.875rem; }
+
 .section-link {
   display: inline-block;
   border: 1px solid currentColor;
@@ -78,11 +78,16 @@ main { padding-block: clamp(2rem, 5vw, 4rem); }
   padding: 0.25rem 0.75rem;
   text-decoration: none;
 }
+.paper-link {
+  border-radius: 0.2rem;
+  font-size: max(12px, 0.6rem);
+  line-height: 1.5;
+  padding: 5px 0.4rem;
+}
 .section-link:hover { background: var(--accent); color: var(--background); }
 .entry-list li { margin-bottom: 1rem; }
-.entry-meta, .site-footer { color: var(--muted); }
+.entry-meta { color: var(--muted); }
 .detail-page { max-width: 760px; margin-inline: auto; }
-.site-footer { padding-block: 2rem; text-align: center; font-size: 0.875rem; }
 dialog { background: var(--background); color: var(--text); border: 1px solid var(--border); border-radius: 0.5rem; }
 dialog::backdrop { background: rgb(0 0 0 / 65%); }
 dialog button { font: inherit; cursor: pointer; }

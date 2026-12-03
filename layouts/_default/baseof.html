@@ -6,7 +6,11 @@
   <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Roboto:wght@400;700&amp;display=swap">
   <link rel="stylesheet" href='{{ "css/site.css" | relURL }}'>
-  {{ if .IsHome }}<script src='{{ "js/ski-badges.js" | relURL }}' defer></script>{{ end }}
+  {{ if .IsHome }}
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <script src='{{ "js/ski-badges.js" | relURL }}' defer></script>
+  {{ end }}
 </head>
 <body>
   <header class="site-header">
@@ -14,7 +18,7 @@
       <a class="site-name" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
       <ul>
         {{ if .IsHome }}
-          <li><a href="#about">About</a></li>
+          <li><a href="#about">Home</a></li>
           {{ range .Params.home_sections }}
             {{ $section := . }}
             {{ with site.GetPage (printf "/%s" $section) }}
@@ -32,6 +36,5 @@
     </nav>
   </header>
   <main class="{{ if .IsHome }}profile-home{{ else }}container{{ end }}">{{ block "main" . }}{{ end }}</main>
-  <footer class="container site-footer">{{ site.Title }}</footer>
 </body>
 </html>

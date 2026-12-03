@@ -11,22 +11,11 @@ aliases:
   - /about.html
 ---
 
-I’m a Vice President in AI and Data Science at Fidelity Investments. Previously, I was a research scientist at Philips Research North America. I earned my PhD in Computer Science and Engineering from the University of Connecticut.
+I’m a Vice President in AI and Data Science at Fidelity Investments, focused on advancing responsible and scalable AI solutions for personalization, user modeling and AI-powered tools that empower associates in their daily workflows, while ensuring alignment with regulatory and enterprise governance. Previously, I was a research scientist at Philips Research North America. I earned my PhD in Computer Science and Engineering from the University of Connecticut.
 
 I work at the intersection of machine learning, data mining, and optimization. In recommender systems, I use Bayesian deep learning to estimate uncertainty and combine active learning with optimization to decide which items to explore when interaction data are sparse. My healthcare research has focused on learning from conflicting biomedical annotations, analyzing medical images, and detecting coding errors in structured medical reports.
 
 I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source library for finding frequent patterns in event sequences subject to user-defined constraints. I’ve used these patterns to predict intent from clickstream data.
-
-<div class="profile-home__details">
-<section>
-
-## Activity and Services
-
-- PC Member of AAAI and IAAI
-- Reviewer of KDD and IJCAI
-
-</section>
-<section>
 
 ## Experience
 
@@ -39,12 +28,14 @@ I co-developed [Seq2Pat](https://github.com/fidelity/seq2pat), an open-source li
 - **University of Connecticut** · 2011–2016<br>
   Ph.D. in Computer Science & Engineering
 
-</section>
-</div>
+## Activity and Services
+
+- PC Member of AAAI, IAAI
+- Reviewer of KDD, IJCAI
 
 ## Skiing
 
-I unlocked badges for skiing milestones in a single day.
+I unlocked badges for skiing milestones.
 
 <div id="ski-badges" style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
   <a href="{{< site-url "/img/ski_everest.png" >}}">

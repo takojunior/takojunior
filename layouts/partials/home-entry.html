@@ -5,6 +5,6 @@
   </p>
   {{ if eq .Section "talks" }}{{ .Summary }}{{ end }}
   {{ with .Params.paperurl }}
-    <a class="section-link" href="{{ if hasPrefix . "/" }}{{ . | strings.TrimPrefix "/" | relURL }}{{ else }}{{ . }}{{ end }}">Read paper</a>
+    <a class="section-link paper-link" href='{{ if hasPrefix . "/" }}{{ . | strings.TrimPrefix "/" | relURL }}{{ else }}{{ . }}{{ end }}'>PDF</a>
   {{ end }}
 </li>

@@ -5,10 +5,18 @@
       <p class="profile-home__name">{{ site.Title }}</p>
       <p>{{ .Params.profile_role }}<br>{{ .Params.profile_affiliation }}</p>
       <ul class="profile-home__links">
-        <li><a href="mailto:{{ site.Params.email }}">Email</a></li>
-        <li><a href="{{ site.Params.scholar }}">Google Scholar</a></li>
-        <li><a href="{{ site.Params.github }}">GitHub</a></li>
-        <li><a href="{{ site.Params.linkedin }}">LinkedIn</a></li>
+        <li><a href="mailto:{{ site.Params.email }}" aria-label="Email">
+          <i class="fas fa-envelope fa-lg" aria-hidden="true"></i>
+        </a></li>
+        <li><a href="{{ site.Params.scholar }}" aria-label="Google Scholar">
+          <i class="ai ai-google-scholar fa-lg" aria-hidden="true"></i>
+        </a></li>
+        <li><a href="{{ site.Params.github }}" aria-label="GitHub">
+          <i class="fab fa-github fa-lg" aria-hidden="true"></i>
+        </a></li>
+        <li><a href="{{ site.Params.linkedin }}" aria-label="LinkedIn">
+          <i class="fab fa-linkedin fa-lg" aria-hidden="true"></i>
+        </a></li>
       </ul>
     </aside>
     <article>
